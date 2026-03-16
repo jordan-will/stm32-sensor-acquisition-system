@@ -1,0 +1,94 @@
+# =========================
+
+# Build folders
+
+# =========================
+
+/Debug/
+/Release/
+/build/
+/bin/
+/obj/
+
+# =========================
+
+# STM32CubeIDE / Eclipse
+
+# =========================
+
+.metadata/
+.settings/
+*.launch
+*.log
+
+# Eclipse generated files
+
+*.pydevproject
+.project
+.cproject
+*.classpath
+
+# =========================
+
+# Temporary / OS files
+
+# =========================
+
+*.tmp
+*.bak
+*.swp
+*~
+
+# Windows
+
+Thumbs.db
+desktop.ini
+
+# Mac
+
+.DS_Store
+
+# =========================
+
+# STM32CubeMX generated backups
+
+# =========================
+
+*.ioc.bak
+*.mxproject.bak
+
+# =========================
+
+# Debug output files
+
+# =========================
+
+*.elf
+*.map
+*.hex
+*.bin
+*.list
+
+# =========================
+
+# VSCode (if opened there)
+
+# =========================
+
+.vscode/
+
+# =========================
+
+# Logs
+
+# =========================
+
+*.log
+
+# =========================
+
+# Coverage / testing
+
+# =========================
+
+coverage/
